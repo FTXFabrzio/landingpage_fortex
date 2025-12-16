@@ -1,0 +1,51 @@
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.plan-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plan-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(9, 76, 255, 0.18);
+  color: #d9e9ff;
+  border: 1px solid rgba(9, 76, 255, 0.25);
+  font-size: 1.1rem;
+}
+
+.plan-card h3 {
+  margin: 0;
+}
+
+.plan-card .btn {
+  margin-top: auto;
+}
+
+.includes {
+  margin-bottom: 18px;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.referential {
+  margin-top: 12px;
+}

@@ -1,0 +1,13 @@
+.architecture {
+  position: relative;
+}
+
+.arch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.arch-card h3 {
+  margin: 6px 0;
+}

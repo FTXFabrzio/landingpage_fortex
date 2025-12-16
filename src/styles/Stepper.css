@@ -1,0 +1,196 @@
+.stepper-shell {
+  width: 100%;
+}
+
+.step-circle-container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  background: #0B0C1B;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 22px;
+  padding: 20px 18px 16px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.step-indicator-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 14px;
+  padding: 0 6px 14px;
+}
+
+.step-indicator {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.step-indicator-inner {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: box-shadow 0.18s ease;
+}
+
+.step-indicator:hover .step-indicator-inner {
+  box-shadow: 0 0 24px rgba(39, 117, 255, 0.25);
+}
+
+.step-number {
+  font-weight: 700;
+  color: #cfd7f3;
+}
+
+.active-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f3f6ff;
+  box-shadow: 0 0 12px rgba(243, 246, 255, 0.45);
+}
+
+.check-icon {
+  width: 20px;
+  height: 20px;
+  color: #021133;
+}
+
+.step-connector {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 999px;
+  overflow: hidden;
+  flex: 1 1 0;
+}
+
+.step-connector-inner {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.step-content-default {
+  background: transparent;
+  border: none;
+  border-radius: 14px;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 10px 8px;
+  color: #e6ebff;
+}
+
+.step-default h4 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: #f3f6ff;
+}
+
+.step-default h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #f3f6ff;
+}
+
+.step-default p {
+  margin: 0 0 10px;
+  color: #cfd7f3;
+  line-height: 1.55;
+}
+
+.step-default ul {
+  margin: 0 0 8px;
+  padding-left: 18px;
+  color: #cfd7f3;
+  display: grid;
+  gap: 8px;
+}
+
+.footer-container {
+  margin-top: 12px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-nav.end {
+  justify-content: flex-end;
+}
+
+.footer-nav.spread {
+  justify-content: space-between;
+}
+
+.back-button,
+.next-button {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f3f6ff;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.next-button {
+  background: linear-gradient(135deg, #2775ff, #3a87ff);
+  border-color: rgba(39, 117, 255, 0.4);
+  box-shadow: 0 12px 30px rgba(9, 76, 255, 0.32);
+}
+
+.back-button:hover,
+.next-button:hover {
+  transform: translateY(-1px);
+}
+
+.back-button:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.next-button:hover {
+  box-shadow: 0 16px 36px rgba(9, 76, 255, 0.42);
+}
+
+.back-button.inactive {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .step-circle-container {
+    max-width: none;
+    margin: 0;
+    padding: 16px 12px 12px;
+  }
+
+  .step-indicator-row {
+    display: none;
+  }
+
+  .step-content-default {
+    padding: 18px 14px 12px;
+  }
+
+  .step-indicator {
+    width: 42px;
+    height: 42px;
+  }
+
+  .step-indicator-inner {
+    width: 42px;
+    height: 42px;
+  }
+
+  .step-default h3 {
+    font-size: 1.2rem;
+  }
+}

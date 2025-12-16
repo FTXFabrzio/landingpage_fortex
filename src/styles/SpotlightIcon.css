@@ -1,0 +1,40 @@
+.spotlight-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 12px;
+  isolation: isolate;
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+  --spotlight-color: rgba(39, 117, 255, 0.28);
+}
+
+.spotlight-icon::before {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(
+    80px circle at var(--mouse-x) var(--mouse-y),
+    var(--spotlight-color),
+    rgba(39, 117, 255, 0.08) 38%,
+    transparent 70%
+  );
+  filter: blur(14px);
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.spotlight-icon:hover::before {
+  opacity: 0.95;
+  transform: scale(1.03);
+}
+
+.spotlight-icon > * {
+  position: relative;
+  z-index: 2;
+}

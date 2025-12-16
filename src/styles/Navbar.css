@@ -1,0 +1,222 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  padding: 10px 16px;
+  background: transparent;
+  backdrop-filter: blur(18px);
+}
+
+.nav-shell {
+  max-width: 1220px;
+  margin: 0 auto;
+  background: rgba(10, 12, 20, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 26px;
+  padding: 10px 16px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f3f6ff;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+
+.brand img {
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(1.1);
+  transition: transform 180ms ease;
+  transform-origin: left center;
+}
+
+.brand:hover img {
+  transform: scale(1.06);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #f3f6ff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.98rem;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.nav-links a:hover {
+  color: #006aff;
+  transform: translateY(-1px);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #000;
+  color: #f3f6ff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-weight: 800;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.lang-switch:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.lang-icon,
+.caret-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-wrap {
+  position: relative;
+  width: fit-content;
+}
+
+.lang-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 260px;
+  background: rgba(0, 0, 0, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(18px);
+  z-index: 50;
+}
+
+.lang-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.72);
+  font-weight: 800;
+  font-size: 0.98rem;
+  text-align: left;
+}
+
+.lang-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.lang-item.active {
+  background: rgba(39, 117, 255, 0.25);
+  color: #dbe6ff;
+}
+
+.lang-code {
+  width: 32px;
+  opacity: 0.9;
+}
+
+.lang-name {
+  font-size: inherit;
+}
+
+.nav-toggle {
+  display: none;
+  background: rgba(0, 0, 0, 0.7);
+  color: #f3f6ff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .nav-inner {
+    position: relative;
+  }
+
+  .nav-shell {
+    padding: 10px 12px;
+    border-radius: 16px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    left: 0;
+    background: rgba(6, 0, 16, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 16px;
+    gap: 14px;
+    min-width: 0;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-6px);
+    transition: opacity 180ms ease, transform 180ms ease;
+    backdrop-filter: blur(22px);
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+    width: 100%;
+    padding: 10px 6px;
+    border-radius: 12px;
+  }
+
+  .lang-switch {
+    width: 100%;
+    justify-content: flex-start;
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+
+  .lang-wrap {
+    width: 100%;
+  }
+
+  .lang-menu {
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+}
